@@ -9,3 +9,6 @@
 ## Snacks
 - Croissant — $2.75
 - Brownie — $2.50
+
+## Happy Hour
+- Latte — $3.00 (5pm–7pm)
