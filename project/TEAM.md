@@ -2,4 +2,4 @@
 
 Add yourself here (one line per person):
 
-- Your Name — Role
+- Jasiel Guillen — QA
