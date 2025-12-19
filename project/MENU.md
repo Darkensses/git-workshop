@@ -2,7 +2,7 @@
 
 ## Drinks
 - Espresso — $2.50
-- Latte — $3.50
+- Oat Latte — $3.50
 - Cold Brew — $3.25
 - Tea — $2.00
 
