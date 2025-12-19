@@ -5,6 +5,7 @@
 - Oat Latte — $3.75
 - Cold Brew — $3.25
 - Tea — $2.00
+- Pumpkin Spice Latte — $4.25
 
 ## Snacks
 - Croissant — $2.75
